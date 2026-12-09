@@ -44,7 +44,7 @@ a { color: inherit; }
 	background-image: url("/noise.png");
 	background-size: 384px 384px;
 	image-rendering: pixelated;
-	opacity: 0.01;
+	opacity: 0.02;
 }
 
 /* Fixed layer behind everything. The shell sits above it (z-index 1). Small + faint on purpose, like stickers.

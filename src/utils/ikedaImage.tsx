@@ -166,7 +166,7 @@ export function IkedaImage({
 	return processedSrc ? (
 		<div className="flex gap-4">
 			{/* eslint-disable-next-line @next/next/no-img-element */}
-			<img src={processedSrc} alt={alt} className={className} style={{ imageRendering: 'pixelated' }} />
+			<img src={processedSrc} alt={alt} className={className} style={{ imageRendering: 'pixelated' }} data-ripple="dithered" />
 			{showDebug && debugInfo && (
 				<div className="content-block text-sm font-mono space-y-2">
 					<div className="text-accent font-bold mb-3">DEBUG INFO</div>

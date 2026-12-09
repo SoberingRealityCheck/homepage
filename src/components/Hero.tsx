@@ -10,8 +10,9 @@ export function Hero({ name, alt = 'Background' }: { name: HeroName; alt?: strin
 	const { w, h } = HEROES[name];
 	return (
 		<div className="hero">
+			{/* data-ripple: waterRipple.ts bends dithered pictures by their own amount, set there */}
 			{/* eslint-disable-next-line @next/next/no-img-element */}
-			<img src={`/heroes/${name}.png`} alt={alt} width={w} height={h} style={{ imageRendering: 'pixelated' }} />
+			<img src={`/heroes/${name}.png`} alt={alt} width={w} height={h} style={{ imageRendering: 'pixelated' }} data-ripple="dithered" />
 		</div>
 	);
 }
